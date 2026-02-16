@@ -118,7 +118,7 @@ int main(void)
 	  if (timer_flag == 1) {
 	       timer_flag = 0;
 	       counter++;
-	       sprintf((char*)tx_data,"Counter Val:%d\r\n",counter);
+	       sprintf((char*)tx_data,"Counter Value:%d\r\n",counter);
 	       HAL_UART_Transmit(&huart2,(uint8_t*) tx_data,strlen(tx_data),1000);
 	     }
 
